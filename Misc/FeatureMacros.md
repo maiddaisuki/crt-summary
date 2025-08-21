@@ -67,9 +67,9 @@ See `Remarks` section in documentaion for `memchr` or similar functions:
 
 ## CRT Compatibility Features
 
-### `_CRT_NON_CONFORMING_SWPRTFS`
+### `_CRT_NON_CONFORMING_SWPRINTFS`
 
-Define `_CRT_NON_CONFORMING_SWPRTFS` to expose and use Microsoft-specific
+Define `_CRT_NON_CONFORMING_SWPRINTFS` to expose and use Microsoft-specific
 non-conforming version of `swprintf`:
 
 - [swprintf](https://learn.microsoft.com/en-us/cpp/c-runtime-library/reference/sprintf-sprintf-l-swprintf-swprintf-l-swprintf-l)
